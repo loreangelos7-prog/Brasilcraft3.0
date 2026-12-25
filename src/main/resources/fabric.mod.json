@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "brasilcraft",
+  "version": "${version}",
+  "name": "BrasilCraft",
+  "description": "Uma aventura inspirada no Brasil.",
+  "icon": "assets/brasilcraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "br.brasilcraft.BrasilCraft"
+    ],
+    "client": [
+      "br.brasilcraft.client.BrasilCraftClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

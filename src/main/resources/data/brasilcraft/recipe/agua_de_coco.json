@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:glass_bottle",
+    "minecraft:melon_slice"
+  ],
+  "result": {
+    "id": "brasilcraft:agua_de_coco",
+    "count": 1
+  }
+}

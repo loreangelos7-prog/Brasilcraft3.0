@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:potato",
+    "minecraft:potato"
+  ],
+  "result": {
+    "id": "brasilcraft:tapioca",
+    "count": 1
+  }
+}

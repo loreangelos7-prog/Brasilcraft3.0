@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:oak_slab",
+    "minecraft:iron_nugget"
+  ],
+  "result": {
+    "id": "brasilcraft:banco_de_bar",
+    "count": 1
+  }
+}

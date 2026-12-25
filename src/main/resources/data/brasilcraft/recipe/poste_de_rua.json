@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:iron_ingot"
+  ],
+  "result": {
+    "id": "brasilcraft:poste_de_rua",
+    "count": 1
+  }
+}
